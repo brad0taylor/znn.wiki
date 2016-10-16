@@ -5,5 +5,8 @@ Jupyter Notebook based NN demos [https://transcranial.github.io/keras-js/](https
 Face Interpolation
 [https://zo7.github.io/blog/2016/09/25/generating-faces.html](https://zo7.github.io/blog/2016/09/25/generating-faces.html)
 
-Wavenet
+Wavenet - world class end to end audio
 [https://deepmind.com/blog/wavenet-generative-model-raw-audio/](https://deepmind.com/blog/wavenet-generative-model-raw-audio/)
+
+50 Fonts
+[https://erikbern.com/2016/01/21/analyzing-50k-fonts-using-deep-neural-networks/](https://erikbern.com/2016/01/21/analyzing-50k-fonts-using-deep-neural-networks/)
