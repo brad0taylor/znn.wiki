@@ -13,3 +13,5 @@ Wavenet - world class end to end audio
 
 stylize images
 [https://github.com/jcjohnson/fast-neural-style/blob/master/README.md](https://github.com/jcjohnson/fast-neural-style/blob/master/README.md)
+
+Neural Doodle [https://github.com/alexjc/neural-doodle](https://github.com/alexjc/neural-doodle)
