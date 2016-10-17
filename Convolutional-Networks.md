@@ -5,3 +5,5 @@ Dilated (Wavenet) [https://arxiv.org/pdf/1609.03499.pdf](https://arxiv.org/pdf/1
 Fast Wavenet [https://github.com/tomlepaine/fast-wavenet](https://github.com/tomlepaine/fast-wavenet)
 
 BasVeeling Implementation [https://github.com/basveeling/wavenet](https://github.com/basveeling/wavenet)
+
+GNNs (rotation invariant) [https://staff.fnwi.uva.nl/m.welling/wp-content/uploads/papers/icml2016_GCNN.pdf](https://staff.fnwi.uva.nl/m.welling/wp-content/uploads/papers/icml2016_GCNN.pdf)
