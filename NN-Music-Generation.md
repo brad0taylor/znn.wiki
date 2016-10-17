@@ -5,3 +5,5 @@ Deephear [http://web.mit.edu/felixsun/www/neural-music.html](http://web.mit.edu/
 Magenta [https://magenta.tensorflow.org/](https://magenta.tensorflow.org/)
 
 Bach or NN [http://www.flow-machines.com/bach-computer-can-tell-difference/](http://www.flow-machines.com/bach-computer-can-tell-difference/)
+
+NN Music [http://www.flow-machines.com/ai-music/](http://www.flow-machines.com/ai-music/)
