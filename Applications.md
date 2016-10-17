@@ -9,3 +9,4 @@ Some interesting applications for real time NN IO processing
 * Autonomous motion/attention
 * Amazon Echo app
 * Open gardening Farmbot ([https://farmbot.io/](https://farmbot.io/)
+* Fractal shape generator (MandelBulb3D to 3D)
