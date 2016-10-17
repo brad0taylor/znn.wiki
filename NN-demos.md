@@ -10,3 +10,6 @@ Wavenet - world class end to end audio
 
 50 Fonts
 [https://erikbern.com/2016/01/21/analyzing-50k-fonts-using-deep-neural-networks/](https://erikbern.com/2016/01/21/analyzing-50k-fonts-using-deep-neural-networks/)
+
+stylize images
+[https://github.com/jcjohnson/fast-neural-style/blob/master/README.md](https://github.com/jcjohnson/fast-neural-style/blob/master/README.md)
