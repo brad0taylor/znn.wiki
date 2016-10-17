@@ -1,0 +1,1 @@
+Montreal [http://videolectures.net/deeplearning2016_montreal/](http://videolectures.net/deeplearning2016_montreal/)
