@@ -2,4 +2,4 @@ Install scripts [https://github.com/deeplearningparis/dl-machine](https://github
 
 Docker Containers [https://hub.docker.com/r/tleyden5iwx/ubuntu-cuda/](https://hub.docker.com/r/tleyden5iwx/ubuntu-cuda/)
 
-Win10 native [http://www.flow-machines.com/ai-music/](http://www.flow-machines.com/ai-music/)
+Win10 native [https://github.com/philferriere/dlwin](https://github.com/philferriere/dlwin)
