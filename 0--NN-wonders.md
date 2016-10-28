@@ -6,3 +6,6 @@ http://arxiv.org/pdf/1608.08225v1.pdf
 Karparthy
 http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
+Image Style
+[https://arxiv.org/pdf/1610.07629v1.pdf](https://arxiv.org/pdf/1610.07629v1.pdf)
+
