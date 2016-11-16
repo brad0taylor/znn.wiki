@@ -1,0 +1,1 @@
+David Silver Video course [https://www.reddit.com/r/MachineLearning/comments/5d1lzt/discussion_reinforcement_learning_lectures_by/?st=ivkhto7z&sh=3ce7445a](https://www.reddit.com/r/MachineLearning/comments/5d1lzt/discussion_reinforcement_learning_lectures_by/?st=ivkhto7z&sh=3ce7445a)
