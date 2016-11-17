@@ -1,1 +1,4 @@
 Montreal [http://videolectures.net/deeplearning2016_montreal/](http://videolectures.net/deeplearning2016_montreal/)
+
+David Silver Reinforcement Learning Lectures 
+[https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwjzy_nPt7DQAhVI12MKHaKXD7kQtwIIKTAC&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dmcv5q7IswLM&usg=AFQjCNEsvWIXyB5WWK6gD-l_avNhkBzQcQ&sig2=fElEkUjMPwwMA0lmFaptaQ](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=3&cad=rja&uact=8&ved=0ahUKEwjzy_nPt7DQAhVI12MKHaKXD7kQtwIIKTAC&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dmcv5q7IswLM&usg=AFQjCNEsvWIXyB5WWK6gD-l_avNhkBzQcQ&sig2=fElEkUjMPwwMA0lmFaptaQ)
